@@ -172,3 +172,16 @@ I keep mentioning [the companion post](https://snimu.github.io/2026/11/01/contin
 
 I thank [Ilija Lichkovski](https://x.com/carnot_cyclist) for two rounds of highly productive reviews on this blog post, as well as several helpful personal discussions.
 
+## Citation
+
+If you'd like to cite this post, you can use the following BibTeX:
+
+```bibtex
+@misc{snimu2026continuallearningarchitecture,
+  author = {Sebastian M{\"u}ller},
+  title = {Speculation on an Architecture for Continual Learning},
+  year = {2026},
+  month = {11},
+  url = {https://snimu.github.io/2026/11/01/continual-learning-architecture.html}
+}
+```
