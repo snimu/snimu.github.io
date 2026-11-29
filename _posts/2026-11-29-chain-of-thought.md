@@ -30,7 +30,7 @@ To explain and visualize the limits of LLMs from a viewpoint of compression, I w
 
 In this case, you cannot represent a fine grained probability distribution, and thus any rollout you will produce by repeated sampling will very quickly accumulate errors.
 
-But you could simply sample 100 bits before sampling the one you care about, then throw them away. This means that there are 2^100 paths that you can take to get to that next bit. If you can simply control the next bit probability distribution at the end of each of those 2^100 paths, and the likelyhood of each path through its intermediate probabilities, you have 4^100 times the resolution for the next bit than if you simply sampled the next bit directly.
+But you could simply sample 100 bits before sampling the one you care about, then throw them away. This means that there are 2^100 paths that you can take to get to that next bit. If you can simply control the next bit probability distribution at the end of each of those 2^100 paths, and the likelihood of each path through its intermediate probabilities, you have 4^100 times finer resolution for the next bit than if you simply sampled the next bit directly.
 
 This is what a CoT is: you sample repeatedly to increase the distribution's resolution in a multiplicative manner, and then throw away intermediate tokens (in the sense that they have no direct effect on the environment, except for the time and energy they take, and the effect they have on the tokens you actually make use of).
 
@@ -50,7 +50,7 @@ I'm not sure I would exactly count undertraining. After all, it's not a limitati
 
 ## Conclusion
 
-This is a fun way of thinking about the role of CoT in LLMs. There are obviously connections to posttraining (What is the minimal unit you should reward for fine-grained credit assignment? Why does GRPO work well with CoT? How much does CoT help quickly adjust the distribution from the pretraining distribution to the posttrained one? etc.); but mostly, I just find it interesting.
+This is a fun way of thinking about the role of CoT in LLMs. There are obviously connections to posttraining (What is the minimal unit you should reward for fine-grained credit assignment? Why does GRPO work well with CoT? How much does CoT help quickly adjust the distribution from the pretraining distribution to the posttrained one? etc.), but mostly, I just find it interesting.
 
 ```bibtex
 @misc{snimu2026chainofthought,
